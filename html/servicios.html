@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Servicios | Ronald Azuero</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = { theme: { extend: { colors: { brand: { 500: '#2563eb', 600: '#1d4ed8' } } } } }
+    </script>
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans flex flex-col min-h-screen">
+
+    <nav class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between h-16 items-center">
+            <div class="font-bold text-xl tracking-tight text-gray-900">Ronald<span class="text-brand-500">Azuero</span>.</div>
+            <div class="hidden md:flex space-x-8">
+                <a href="index.html" class="text-gray-500 hover:text-brand-500 transition-colors">Inicio</a>
+                <a href="about.html" class="text-gray-500 hover:text-brand-500 transition-colors">Sobre Mí</a>
+                <a href="proyectos.html" class="text-gray-500 hover:text-brand-500 transition-colors">Productos</a>
+                <a href="servicios.html" class="text-brand-500 font-medium border-b-2 border-brand-500 pb-1">Servicios</a>
+                <a href="contacto.html" class="text-gray-500 hover:text-brand-500 transition-colors">Contacto</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="flex-grow max-w-7xl mx-auto px-4 py-16 w-full">
+        <h2 class="text-4xl font-extrabold text-gray-900 mb-10 text-center">Ecosistema Tecnológico</h2>
+        
+        <div class="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+            <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-200">
+                <h3 class="text-2xl font-bold mb-4 text-brand-600">Desarrollo Frontend</h3>
+                <ul class="space-y-3 text-gray-600">
+                    <li class="flex items-center">✓ Angular v21 & React 19</li>
+                    <li class="flex items-center">✓ Next.js (App Router)</li>
+                    <li class="flex items-center">✓ Tailwind CSS v4 & Framer Motion</li>
+                </ul>
+            </div>
+            
+            <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-200">
+                <h3 class="text-2xl font-bold mb-4 text-brand-600">Backend & Web3</h3>
+                <ul class="space-y-3 text-gray-600">
+                    <li class="flex items-center">✓ Node.js v20 & Express</li>
+                    <li class="flex items-center">✓ Supabase & Neon Postgres</li>
+                    <li class="flex items-center">✓ Solana web3.js & Google Gemini API</li>
+                </ul>
+            </div>
+            
+            <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-200 md:col-span-2 text-center">
+                <h3 class="text-2xl font-bold mb-4 text-gray-900">Infraestructura y Redes</h3>
+                <p class="text-gray-600">
+                    Administración de redes con enfoque en seguridad. Experiencia en configuraciones Cisco IOS, enrutamiento OSPF y Next-Generation Firewalls (NGFW). Entornos virtualizados con VMware y optimización de Windows LTSC.
+                </p>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-gray-900 text-gray-500 py-6 text-center border-t border-gray-800">
+        <p>&copy; 2026 Ronald Azuero Maldonado. UTMACH.</p>
+    </footer>
+</body>
+</html>

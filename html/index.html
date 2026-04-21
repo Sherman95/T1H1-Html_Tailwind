@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inicio | Ronald Azuero</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = { theme: { extend: { colors: { brand: { 500: '#2563eb', 600: '#1d4ed8' } } } } }
+    </script>
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans flex flex-col min-h-screen">
+
+    <nav class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between h-16 items-center">
+            <div class="font-bold text-xl tracking-tight text-gray-900">Ronald<span class="text-brand-500">Azuero</span>.</div>
+            <div class="hidden md:flex space-x-8">
+                <a href="index.html" class="text-brand-500 font-medium border-b-2 border-brand-500 pb-1">Inicio</a>
+                <a href="about.html" class="text-gray-500 hover:text-brand-500 transition-colors">Sobre Mí</a>
+                <a href="proyectos.html" class="text-gray-500 hover:text-brand-500 transition-colors">Productos</a>
+                <a href="servicios.html" class="text-gray-500 hover:text-brand-500 transition-colors">Servicios</a>
+                <a href="contacto.html" class="text-gray-500 hover:text-brand-500 transition-colors">Contacto</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="flex-grow flex items-center justify-center bg-gray-900 text-white">
+        <div class="max-w-4xl mx-auto px-4 py-20 text-center">
+            <span class="text-brand-500 font-semibold tracking-wide uppercase">Ingeniería en Tecnologías de la Información</span>
+            <h1 class="mt-4 text-5xl md:text-7xl font-extrabold tracking-tight">Construyendo el futuro con <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-emerald-400">Código y Data</span></h1>
+            <p class="mt-6 text-xl text-gray-300 max-w-2xl mx-auto">Desarrollador Full Stack de Piñas, El Oro. Especializado en ecosistemas modernos, Web3 e Inteligencia Artificial.</p>
+            <div class="mt-10 flex justify-center gap-4">
+                <a href="proyectos.html" class="bg-brand-500 hover:bg-brand-600 px-8 py-3 rounded-lg font-bold transition">Ver Productos</a>
+                <a href="about.html" class="bg-transparent border border-gray-500 hover:border-white px-8 py-3 rounded-lg font-bold transition">Conóceme</a>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-gray-900 text-gray-500 py-6 text-center border-t border-gray-800">
+        <p>&copy; 2026 Ronald Azuero Maldonado. UTMACH.</p>
+    </footer>
+</body>
+</html>
